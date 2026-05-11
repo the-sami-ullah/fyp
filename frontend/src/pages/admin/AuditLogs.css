@@ -1,0 +1,145 @@
+.audit-logs {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 24px;
+}
+
+.page-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #6B7280;
+}
+
+.filters-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 14px;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+}
+
+.filter-select {
+  padding: 10px 14px;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+}
+
+.refresh-btn {
+  padding: 10px 20px;
+  background: #F3F4F6;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.logs-container {
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #E5E7EB;
+  overflow: hidden;
+}
+
+.log-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #F3F4F6;
+  transition: background 0.2s;
+}
+
+.log-item:hover {
+  background: #F9FAFB;
+}
+
+.log-item.failed {
+  background: #FEF2F2;
+}
+
+.log-icon {
+  font-size: 24px;
+}
+
+.log-content {
+  flex: 1;
+}
+
+.log-header {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.log-action {
+  font-weight: 600;
+  color: #2563EB;
+}
+
+.log-user {
+  color: #1F2937;
+}
+
+.log-time {
+  font-size: 12px;
+  color: #6B7280;
+}
+
+.log-details {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+  color: #6B7280;
+  flex-wrap: wrap;
+}
+
+.log-status {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.log-status.success {
+  background: #D1FAE5;
+  color: #059669;
+}
+
+.log-status.failed {
+  background: #FEE2E2;
+  color: #DC2626;
+}
+
+.audit-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 16px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px;
+  color: #6B7280;
+}

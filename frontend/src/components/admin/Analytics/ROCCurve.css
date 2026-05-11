@@ -1,0 +1,56 @@
+.roc-curve {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #E5E7EB;
+}
+
+.roc-curve h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.roc-curve p {
+  font-size: 13px;
+  color: #2563EB;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.curve-container {
+  display: flex;
+  justify-content: center;
+}
+
+.roc-svg {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+.roc-stats {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.roc-stats .stat {
+  text-align: center;
+}
+
+.roc-stats .stat span {
+  display: block;
+  font-size: 11px;
+  color: #6B7280;
+}
+
+.roc-stats .stat strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1F2937;
+}

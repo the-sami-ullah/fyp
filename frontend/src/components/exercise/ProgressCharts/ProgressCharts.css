@@ -1,0 +1,161 @@
+.chart-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #E5E7EB;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.chart-header h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.chart-stats {
+  display: flex;
+  gap: 12px;
+}
+
+.improvement {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.improvement.positive {
+  background: #D1FAE5;
+  color: #059669;
+}
+
+.improvement.negative {
+  background: #FEF3C7;
+  color: #D97706;
+}
+
+.average {
+  font-size: 13px;
+  font-weight: 600;
+  color: #2563EB;
+}
+
+.pain-chart-container,
+.completion-chart-container {
+  display: flex;
+  gap: 8px;
+  height: 250px;
+  position: relative;
+}
+
+.chart-y-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #9CA3AF;
+  width: 30px;
+}
+
+.chart-bars-container {
+  flex: 1;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.pain-bar-wrapper,
+.completion-bar-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  height: 100%;
+}
+
+.pain-bar,
+.completion-bar {
+  width: 100%;
+  max-width: 40px;
+  border-radius: 8px;
+  transition: height 0.3s ease;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pain-bar {
+  background: #F59E0B;
+}
+
+.completion-bar {
+  background: #2563EB;
+}
+
+.pain-value,
+.completion-value {
+  font-size: 10px;
+  font-weight: 600;
+  color: white;
+  position: absolute;
+  top: -18px;
+}
+
+.pain-label,
+.completion-label {
+  font-size: 10px;
+  color: #6B7280;
+}
+
+.chart-footer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #E5E7EB;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+}
+
+.legend-color {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.chart-footer p {
+  text-align: center;
+  font-size: 11px;
+  color: #6B7280;
+  margin: 0;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #6B7280;
+}
+
+.no-data .hint {
+  font-size: 11px;
+  margin-top: 8px;
+}

@@ -1,0 +1,209 @@
+/* Add to ReportPreview.css */
+
+/* Modal overlay styles */
+.report-preview-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+/* Modal container */
+.report-preview {
+  background: white;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Header styles */
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.preview-header h3 {
+  margin: 0;
+  color: #111827;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Close button */
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #6b7280;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.close-btn:focus {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+/* Content styles */
+.preview-content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+/* Metadata styles */
+.report-meta {
+  background-color: #f9fafb;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+.report-meta > div {
+  margin-bottom: 8px;
+}
+
+.report-meta > div:last-child {
+  margin-bottom: 0;
+}
+
+/* Placeholder styles */
+.report-placeholder {
+  text-align: center;
+  padding: 48px 24px;
+  background-color: #f9fafb;
+  border-radius: 8px;
+  border: 2px dashed #e5e7eb;
+}
+
+.placeholder-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.report-placeholder p {
+  color: #6b7280;
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Footer styles */
+.preview-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 24px;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Button styles */
+.download-btn,
+.close-btn-secondary {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.download-btn {
+  background-color: #3B82F6;
+  color: white;
+}
+
+.download-btn:hover {
+  background-color: #2563EB;
+  transform: translateY(-1px);
+}
+
+.download-btn:focus {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px white, 0 0 0 4px #3B82F6;
+}
+
+.close-btn-secondary {
+  background-color: #f3f4f6;
+  color: #374151;
+}
+
+.close-btn-secondary:hover {
+  background-color: #e5e7eb;
+}
+
+.close-btn-secondary:focus {
+  outline: 2px solid #6b7280;
+  outline-offset: 2px;
+}
+
+/* Focus trap and keyboard navigation */
+.report-preview:focus {
+  outline: none;
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+  .report-preview {
+    width: 95%;
+    max-height: 90vh;
+  }
+  
+  .preview-header,
+  .preview-content,
+  .preview-footer {
+    padding: 16px;
+  }
+  
+  .preview-footer {
+    flex-direction: column-reverse;
+  }
+  
+  .download-btn,
+  .close-btn-secondary {
+    width: 100%;
+  }
+}
+
+/* Ensure proper focus management */
+button:focus-visible {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}

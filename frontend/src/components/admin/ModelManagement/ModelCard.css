@@ -1,0 +1,70 @@
+/* Add these styles to your existing ModelCard.css */
+
+/* Status badge styles - replace inline styles */
+.model-status.status-active {
+  background: rgba(16, 185, 129, 0.125);
+  color: #10B981;
+}
+
+.model-status.status-training {
+  background: rgba(245, 158, 11, 0.125);
+  color: #F59E0B;
+}
+
+.model-status.status-deprecated {
+  background: rgba(239, 68, 68, 0.125);
+  color: #EF4444;
+}
+
+.model-status.status-failed {
+  background: rgba(220, 38, 38, 0.125);
+  color: #DC2626;
+}
+
+.model-status.status-default {
+  background: rgba(107, 114, 128, 0.125);
+  color: #6B7280;
+}
+
+/* Status select border colors */
+.status-select.status-active {
+  border-color: #10B981;
+}
+
+.status-select.status-training {
+  border-color: #F59E0B;
+}
+
+.status-select.status-deprecated {
+  border-color: #EF4444;
+}
+
+.status-select.status-failed {
+  border-color: #DC2626;
+}
+
+.status-select.status-default {
+  border-color: #6B7280;
+}
+
+/* Ensure the select has proper focus styles for accessibility */
+.status-select:focus {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+/* Ensure the select has proper styling */
+.status-select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border-width: 1px;
+  border-style: solid;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.status-select:hover {
+  background-color: #f9fafb;
+}

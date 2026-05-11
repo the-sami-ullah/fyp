@@ -1,0 +1,95 @@
+.status-select.status-active {
+  color: #10B981;
+}
+
+.status-select.status-inactive {
+  color: #F59E0B;
+}
+
+.status-select.status-suspended {
+  color: #EF4444;
+}
+
+.status-select.status-default {
+  color: #6B7280;
+}
+
+/* Ensure selects have proper focus styles for accessibility */
+.role-select:focus,
+.status-select:focus {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+/* Style for the select elements */
+.role-select,
+.status-select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  background-color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.role-select:hover,
+.status-select:hover {
+  background-color: #f9fafb;
+  border-color: #9ca3af;
+}
+
+/* Delete button accessibility */
+.delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.delete-btn:hover {
+  background-color: #fee2e2;
+  transform: scale(1.05);
+}
+
+.delete-btn:focus {
+  outline: 2px solid #3B82F6;
+  outline-offset: 2px;
+}
+
+/* Avatar accessibility */
+.user-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #e0e7ff;
+  color: #4f46e5;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* User cell styling */
+.user-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Table cell padding */
+.user-table td,
+.user-table th {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Hover effect for table rows */
+.user-table tbody tr:hover {
+  background-color: #f9fafb;
+}
